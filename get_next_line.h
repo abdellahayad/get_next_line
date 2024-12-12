@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line.h                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aayad <marvin@42.fr>                       +#+  +:+       +#+        */
+/*   By: aayad <aayad@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/12/08 20:53:40 by aayad             #+#    #+#             */
-/*   Updated: 2024/12/08 20:57:28 by aayad            ###   ########.fr       */
+/*   Updated: 2024/12/11 15:46:35 by aayad            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,6 @@
 # include <unistd.h>
 # include <stdlib.h>
 # include <fcntl.h>
-# include <libc.h>
 
 # ifndef BUFFER_SIZE
 #  define BUFFER_SIZE 1000000
